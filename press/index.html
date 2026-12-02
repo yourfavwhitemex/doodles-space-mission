@@ -18,7 +18,8 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Fredoka',ui-rounded,system-ui,sans-serif;overflow-x:clip}
-img{display:block;max-width:100%;height:auto}
+img,video{display:block;max-width:100%;height:auto}
+.shot video{width:100%;aspect-ratio:16/9;background:#8271e8}
 a{color:inherit;overflow-wrap:anywhere}
 h1,h2,h3{font-weight:700;line-height:1.1;margin:0}
 .brand{color:#fff;-webkit-text-stroke:.16em var(--ink);paint-order:stroke fill;text-shadow:0 .1em 0 var(--ink);letter-spacing:.01em}
@@ -96,10 +97,10 @@ footer{color:#fff;text-align:center;padding:30px 16px 46px;font-size:15px}
 <body>
 <nav class="nav" aria-label="Sections"><div class="wrap">
   <b>Doodles Space Mission</b>
-  <a href="#facts">Facts</a><a href="#copy">Copy</a><a href="#features">Features</a><a href="#ships">Ships</a><a href="#controls">Controls</a><a href="#screenshots">Screenshots</a><a href="#art">Logo &amp; art</a><a href="../">Play</a>
+  <a href="#top">Trailer</a><a href="#facts">Facts</a><a href="#copy">Copy</a><a href="#features">Features</a><a href="#ships">Ships</a><a href="#controls">Controls</a><a href="#screenshots">Screenshots</a><a href="#art">Logo &amp; art</a><a href="../">Play</a>
 </div></nav>
 
-<header class="band hero">
+<header class="band hero" id="top">
   <div class="wrap">
     <div>
       <div class="top">
@@ -110,8 +111,8 @@ footer{color:#fff;text-align:center;padding:30px 16px 46px;font-size:15px}
           <a class="play" href="../">Play now ▸</a>
         </div>
       </div>
-      <div class="card shot"><img src="keyart.jpg" alt="Doodles Space Mission key art: a ringed pastel world inside a mint badge, with clouds and planets" width="1920" height="1080"></div>
-      <p class="cap">Key art from the title screen, 1920 × 1080.</p>
+      <div class="card shot"><video controls playsinline preload="metadata" poster="keyart.jpg" width="1920" height="1080" aria-label="Doodles Space Mission trailer"><source src="trailer.mp4" type="video/mp4"></video></div>
+      <p class="cap">Trailer, 30 seconds, 1920 × 1080, captured from real gameplay with the game's own music and sound effects. <a href="trailer.mp4" download>Download the MP4</a>.</p>
     </div>
     <aside id="facts">
       <div class="card facts">
@@ -248,6 +249,7 @@ footer{color:#fff;text-align:center;padding:30px 16px 46px;font-size:15px}
     <div class="art">
       <figure><div class="ph"><img src="logo.png" alt="Season 1 badge logo" loading="lazy"></div><figcaption><a href="logo.png" download>Badge logo</a>, transparent PNG, 1236 × 1006</figcaption></figure>
       <figure><div class="ph"><img src="keyart.jpg" alt="Key art" loading="lazy"></div><figcaption><a href="keyart.jpg" download>Key art</a> (title screen), 1920 × 1080</figcaption></figure>
+      <figure><div class="ph"><img src="keyart.jpg" alt="Trailer poster frame" loading="lazy"></div><figcaption><a href="trailer.mp4" download>Trailer</a>, MP4, 30 seconds, 1920 × 1080</figcaption></figure>
       <figure><div class="ph"><img src="banner.jpg" alt="Banner with the badge over a village scene" loading="lazy"></div><figcaption><a href="banner.jpg" download>Banner</a>, 1920 × 1080</figcaption></figure>
       <figure><div class="ph"><img src="ships_lineup.png" alt="Ship lineup" loading="lazy"></div><figcaption><a href="ships_lineup.png" download>Ship lineup</a>, 2400 × 620</figcaption></figure>
       <figure><div class="ph"><img src="thumb.png" alt="Social card" loading="lazy"></div><figcaption><a href="thumb.png" download>Social card</a>, 1200 × 630</figcaption></figure>
