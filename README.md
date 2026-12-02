@@ -56,7 +56,7 @@ No game engine or outside libraries; the only thing loaded from the internet is 
 
 1. In the repository, go to **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to **Deploy from a branch**, then choose **main** and **/ (root)**, and save.
-3. The `CNAME` file sets the custom address to `spacemission.victorianuestra.com`. In the domain's DNS, add a `CNAME` record named `spacemission` pointing to `yourfavwhitemex.github.io`.
+3. The `CNAME` file sets the custom address to `doodlessm.victorianuestra.com`. In the domain's DNS, add a `CNAME` record named `doodlessm` pointing to `yourfavwhitemex.github.io`.
 4. Once GitHub's DNS check passes, tick **Enforce HTTPS**.
 
 Every push to `main` updates the live game.
