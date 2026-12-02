@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doodles Space Mission Press Kit</title>
+<meta name="description" content="Press kit for Doodles Space Mission, a pastel cartoon flying game that plays in the browser.">
+<meta property="og:title" content="Doodles Space Mission Press Kit">
+<meta property="og:description" content="Fly five Doodles spacecraft over a small round pastel planet. Race rings, explore villages, pop Gloomlings. Free in the browser.">
+<meta property="og:image" content="thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, bright, a cartoon sticker sheet that is still tidy enough for an editor
+   COLOUR and TYPE: Doodles purple ground, white cards with thick black ink, pastel accents; Fredoka throughout
+   LAYOUT: badge and key art up top with the fact sheet, then copy, features, ships, modes, controls, screenshots, art, credits */
+:root{--bg:#8271e8;--bg2:#7462dc;--ink:#141018;--card:#fffaf6;--pink:#ffb0dc;--lav:#aebff9;--sky:#98e9ec;--mint:#98efc4;--butter:#fde27a;--peach:#fdc68c;--mute:#5d5470}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Fredoka',ui-rounded,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;overflow-wrap:anywhere}
+h1,h2,h3{font-weight:700;line-height:1.1;margin:0}
+.brand{color:#fff;-webkit-text-stroke:.16em var(--ink);paint-order:stroke fill;text-shadow:0 .1em 0 var(--ink);letter-spacing:.01em}
+.brand .lt{display:inline-block}.brand .wd{white-space:nowrap;display:inline-block}
+h2.brand{font-size:clamp(30px,4.4vw,46px);margin:0 0 20px}
+h3{font-size:20px;margin:0 0 4px}
+.band{padding:clamp(28px,4.5vw,64px) max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 6px 0 var(--ink)}
+.nav{position:sticky;top:0;z-index:5;background:rgba(116,98,220,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+.nav .wrap{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;padding:10px max(5vw,16px)}
+.nav b{color:#fff;-webkit-text-stroke:.14em var(--ink);paint-order:stroke fill;font-size:19px;margin-right:auto}
+.nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.nav a:hover{text-decoration:underline}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.top{display:flex;gap:22px;align-items:center;margin-bottom:22px}
+.top img{width:clamp(120px,16vw,190px);flex:none;filter:drop-shadow(0 6px 0 rgba(20,16,24,.35))}
+.top h1{font-size:clamp(34px,5.2vw,62px)}
+.tag{color:#fff;font-weight:600;font-size:clamp(18px,2vw,22px);margin:10px 0 0}
+.shot{border-radius:22px;overflow:hidden}
+.cap{color:#fff;font-size:15px;margin:12px 4px 0}
+.play{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:var(--pink);border:3px solid var(--ink);border-radius:999px;box-shadow:0 5px 0 var(--ink);padding:12px 26px;font-weight:700;font-size:20px;text-decoration:none}
+.play:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
+.facts{padding:20px 22px}
+.facts dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 16px}
+.facts dt{font-weight:700;color:#5b48c9;white-space:nowrap}
+.facts dd{margin:0}
+.pitch{margin:16px 0 0;padding:16px 20px;background:var(--butter);font-weight:600;font-size:19px;line-height:1.45}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;align-items:start}
+.copy{padding:20px;display:flex;flex-direction:column;gap:12px}
+.copy p{margin:0;max-width:72ch}
+.copy .meta{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.copy .meta span{color:var(--mute);font-size:15px}
+button{font:700 15px 'Fredoka',system-ui,sans-serif;background:var(--mint);color:var(--ink);border:3px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 var(--ink);min-height:44px;padding:0 18px;cursor:pointer}
+button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.feat .card{padding:18px 20px}
+.feat .card:nth-child(6n+1){background:#ffe3f1}.feat .card:nth-child(6n+2){background:#e4eaff}.feat .card:nth-child(6n+3){background:#e0fafa}
+.feat .card:nth-child(6n+4){background:#e3fbef}.feat .card:nth-child(6n+5){background:#fff5cf}.feat .card:nth-child(6n+6){background:#ffecd9}
+.feat p{margin:0}
+.ships{padding:16px}
+.lineup{border-radius:16px;overflow:hidden;border:3px solid var(--ink);background:var(--bg)}
+.shipgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:14px}
+.shipgrid div{text-align:center;font-size:15px}
+.shipgrid b{display:block;font-size:17px}
+.pill{display:inline-block;margin-top:4px;padding:1px 10px;border:2px solid var(--ink);border-radius:999px;font-size:13px;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:2px solid #e8e0f2;vertical-align:top}
+th{font-weight:700;background:#f1ecff}
+tr:last-child td{border-bottom:0}
+.tablecard{overflow:hidden}
+.tablewrap{overflow-x:auto}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.modes .card{padding:16px 18px}.modes p{margin:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.gallery figure{margin:0;padding:8px;background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink)}
+.gallery img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.gallery figcaption{font-size:15px;padding:8px 4px 2px;display:flex;justify-content:space-between;gap:10px}
+.gallery figcaption a{font-weight:600;white-space:nowrap}
+.art{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.art figure{margin:0;padding:10px;background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column;gap:8px}
+.art .ph{background:repeating-conic-gradient(#eee 0 25%,#fff 0 50%) 0 0/20px 20px;border-radius:12px;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;overflow:hidden}
+.art .ph img{max-height:100%;object-fit:contain}
+.art figcaption{font-size:15px}
+.note{color:#fff;font-size:15px;margin:16px 4px 0;max-width:80ch}
+.credits{padding:22px}
+.credits ul{margin:0;padding-left:20px}
+.credits li{margin:6px 0}
+footer{color:#fff;text-align:center;padding:30px 16px 46px;font-size:15px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.shipgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.nav{position:static}}
+@media (max-width:520px){.shipgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.top{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections"><div class="wrap">
+  <b>Doodles Space Mission</b>
+  <a href="#facts">Facts</a><a href="#copy">Copy</a><a href="#features">Features</a><a href="#ships">Ships</a><a href="#controls">Controls</a><a href="#screenshots">Screenshots</a><a href="#art">Logo &amp; art</a><a href="../">Play</a>
+</div></nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="top">
+        <img src="logo.png" alt="Doodles Space Mission Season 1 badge logo" width="1236" height="1006">
+        <div>
+          <h1 class="brand" data-brand>Space Mission</h1>
+          <p class="tag">Pick a ship. Fly the little planet. Pop the Gloomlings.</p>
+          <a class="play" href="../">Play now ▸</a>
+        </div>
+      </div>
+      <div class="card shot"><img src="keyart.jpg" alt="Doodles Space Mission key art: a ringed pastel world inside a mint badge, with clouds and planets" width="1920" height="1080"></div>
+      <p class="cap">Key art from the title screen, 1920 × 1080.</p>
+    </div>
+    <aside id="facts">
+      <div class="card facts">
+        <h2 class="brand" data-brand style="font-size:30px;margin-bottom:14px">Fact sheet</h2>
+        <dl>
+          <dt>Title</dt><dd>Doodles Space Mission (Season 1)</dd>
+          <dt>Genre</dt><dd>3D arcade flying, racing and exploration</dd>
+          <dt>Platform</dt><dd>Web browser, on desktop and phone (held sideways)</dd>
+          <dt>Play at</dt><dd><a href="https://doodlessm.victorianuestra.com">doodlessm.victorianuestra.com</a></dd>
+          <dt>Price</dt><dd>Free, no account, no install</dd>
+          <dt>Players</dt><dd>1</dd>
+          <dt>Ships</dt><dd>5 Doodles spacecraft</dd>
+          <dt>Modes</dt><dd>Tutorial, ring races, time trials, deliveries, free flight</dd>
+          <dt>Run length</dt><dd>Races about 20 seconds to 2 minutes; free flight as long as you like</dd>
+          <dt>Saves</dt><dd>Best times, medals and discoveries are kept in the browser</dd>
+          <dt>Tech</dt><dd>Hand-built WebGL renderer with cel shading, ink outlines and real-time shadows. No game engine.</dd>
+        </dl>
+      </div>
+      <p class="card pitch">Five chunky little spacecraft, one tiny round planet, and a sky full of grumpy storm puffs.</p>
+    </aside>
+  </div>
+</header>
+
+<section class="band" id="copy">
+  <div class="wrap">
+    <h2 class="brand" data-brand>Ready-to-use copy</h2>
+    <div class="cols">
+      <div class="card copy">
+        <div class="meta"><h3>Short</h3><span>about 25 words</span></div>
+        <p data-copy>Doodles Space Mission is a free pastel flying game in your browser. Pick one of five Doodles spacecraft, race rings, explore a tiny planet and pop Gloomlings.</p>
+        <button type="button" data-copy-btn>Copy</button>
+      </div>
+      <div class="card copy">
+        <div class="meta"><h3>Medium</h3><span>about 60 words</span></div>
+        <p data-copy>Doodles Space Mission turns a cartoon sticker sheet into a 3D world you can fly. Choose from five Doodles spacecraft, from a pink rocket car to a lavender saucer, and swoop over meadows, lavender mountains, striped canyons and seaside villages on a small round planet. Race through rings, land at outposts, deliver cargo, or just loop the loop and blast the grumpy Gloomlings.</p>
+        <button type="button" data-copy-btn>Copy</button>
+      </div>
+      <div class="card copy">
+        <div class="meta"><h3>Long</h3><span>about 140 words</span></div>
+        <p data-copy>Doodles Space Mission is a bright, chunky flying game that runs in any modern browser, on desktop or phone, with nothing to install. Players pick one of five Doodles spacecraft: the Cyan Twin Engine, Pink Rocket Car, White Explorer, Mint Flower Pod or Lavender Saucer, each with its own feel. The world is a small round planet drawn like a cartoon, with flat pastel colours and thick ink outlines, but it is fully 3D: rolling meadows, snow-capped lavender mountains, canyons, rivers, beaches, little towns and campsites. Fly it from the cockpit, from behind, or from overhead. Race five ring routes for gold, silver and bronze, run deliveries between landing pads, or explore freely to find landmarks and orbs. Grumpy storm puffs called Gloomlings lob goo at you; your twin blasters pop them, and anything else you hit goes up in a cloud of confetti before growing back.</p>
+        <button type="button" data-copy-btn>Copy</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2 class="brand" data-brand>What makes it fun</h2>
+    <div class="feat">
+      <div class="card"><h3>A cartoon you can fly through</h3><p>Flat pastel colours, two-tone shading and black ink outlines, like the Doodles art, but the hills, canyons and villages are real 3D with real shadows.</p></div>
+      <div class="card"><h3>A tiny round planet</h3><p>Climb high and the ground curves away beneath you. Meadows, lavender mountains with snow caps, striped canyons, rivers and beaches all fit on one little world.</p></div>
+      <div class="card"><h3>Loops, rolls and boosts</h3><p>Pull all the way back to fly straight up and over the top. Barrel roll on a tap, and boost to jet speed when you need to catch a ring.</p></div>
+      <div class="card"><h3>Gloomlings</h3><p>Grumpy storm puffs swoop in front of you and throw goo. The crosshair locks on, your twin blasters pop them, and your shield recharges between hits.</p></div>
+      <div class="card"><h3>Things go boom</h3><p>Trees, rocks, tents, market stalls and houses burst into confetti and debris when shot, then quietly grow back a minute later.</p></div>
+      <div class="card"><h3>Places to find</h3><p>Three little towns with fountains and markets, campsites with campfires and tents, forest outposts with lookout towers, plus landmarks and orbs to collect.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ships">
+  <div class="wrap">
+    <h2 class="brand" data-brand>The ships</h2>
+    <div class="card ships">
+      <div class="lineup"><img src="ships_lineup.png" alt="The five Doodles spacecraft side by side: Cyan Twin Engine, Pink Rocket Car, White Explorer, Mint Flower Pod and Lavender Saucer" width="2400" height="620"></div>
+      <div class="shipgrid">
+        <div><b>Cyan Twin Engine</b>Swept cyan wings and two big cream engines.<br><span class="pill" style="background:var(--sky)">Fast</span></div>
+        <div><b>Pink Rocket Car</b>A bubbly pink car with a rocket strapped to the roof.<br><span class="pill" style="background:var(--pink)">Balanced</span></div>
+        <div><b>White Explorer</b>A sleek explorer with a lavender ring and a bubble dome.<br><span class="pill" style="background:#fff">Stable</span></div>
+        <div><b>Mint Flower Pod</b>A mint pod with a daisy, antennae and a strapped-on engine.<br><span class="pill" style="background:var(--mint)">Relaxed handling</span></div>
+        <div><b>Lavender Saucer</b>A round saucer with a bubble canopy.<br><span class="pill" style="background:var(--lav)">Agile</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="modes">
+  <div class="wrap">
+    <h2 class="brand" data-brand>Ways to play</h2>
+    <div class="modes">
+      <div class="card"><h3>Tutorial</h3><p>Learn to steer, climb, boost, roll and land, one move at a time.</p></div>
+      <div class="card"><h3>Ring races</h3><p>Five routes, from Daisy Drift to Planet Loop, with gold, silver and bronze times.</p></div>
+      <div class="card"><h3>Time trials</h3><p>The same routes against the clock and your own best.</p></div>
+      <div class="card"><h3>Deliveries</h3><p>Pick up cargo at one landing pad and set it down gently at another.</p></div>
+      <div class="card"><h3>Free flight</h3><p>Explore the whole planet, discover landmarks, collect orbs and pop Gloomlings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="controls">
+  <div class="wrap">
+    <h2 class="brand" data-brand>Controls</h2>
+    <div class="card tablecard"><div class="tablewrap">
+      <table>
+        <thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Phone</th></tr></thead>
+        <tbody>
+          <tr><td>Steer, climb, dive</td><td>Mouse, or A / D and W / S</td><td>Thumbstick</td></tr>
+          <tr><td>Loop the loop</td><td>Hold full climb or dive</td><td>Hold the stick fully up or down</td></tr>
+          <tr><td>Throttle</td><td>R / F or mouse wheel</td><td>Throttle slider</td></tr>
+          <tr><td>Boost</td><td>Shift, or hold the left mouse button</td><td>BOOST</td></tr>
+          <tr><td>Shoot</td><td>X, J or Enter, or hold the right mouse button</td><td>FIRE (hold)</td></tr>
+          <tr><td>Barrel roll</td><td>Click</td><td>ROLL</td></tr>
+          <tr><td>Camera</td><td>Space or C</td><td>CAM</td></tr>
+          <tr><td>Land or take off</td><td>E</td><td>LAND</td></tr>
+          <tr><td>Map and pause</td><td>M and Esc</td><td>Buttons at the top right</td></tr>
+        </tbody>
+      </table>
+    </div></div>
+  </div>
+</section>
+
+<section class="band" id="screenshots">
+  <div class="wrap">
+    <h2 class="brand" data-brand>Screenshots</h2>
+    <div class="gallery">
+      <figure><a href="screenshot_1.jpg"><img src="screenshot_1.jpg" alt="Cyan Twin Engine flying over a lake in the meadows" loading="lazy" width="1920" height="1080"></a><figcaption>Meadows and lakes <a href="screenshot_1.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_2.jpg"><img src="screenshot_2.jpg" alt="White Explorer flying over striped pink and peach canyons" loading="lazy" width="1920" height="1080"></a><figcaption>Striped canyons <a href="screenshot_2.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_3.jpg"><img src="screenshot_3.jpg" alt="Lavender Saucer above a village of red and green roofed houses" loading="lazy" width="1920" height="1080"></a><figcaption>A village and its market <a href="screenshot_3.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_4.jpg"><img src="screenshot_4.jpg" alt="Cockpit view with pink dashboard gauges over green hills" loading="lazy" width="1920" height="1080"></a><figcaption>Cockpit view <a href="screenshot_4.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_5.jpg"><img src="screenshot_5.jpg" alt="Crosshair locked onto a group of purple Gloomlings ahead of the Pink Rocket Car" loading="lazy" width="1920" height="1080"></a><figcaption>Locked onto Gloomlings <a href="screenshot_5.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_6.jpg"><img src="screenshot_6.jpg" alt="A market stall bursting into confetti and debris" loading="lazy" width="1920" height="1080"></a><figcaption>Things go boom <a href="screenshot_6.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_7.jpg"><img src="screenshot_7.jpg" alt="High above the planet, the ground curving away toward the horizon" loading="lazy" width="1920" height="1080"></a><figcaption>The little round planet <a href="screenshot_7.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_8.jpg"><img src="screenshot_8.jpg" alt="A campsite with a campfire, tents and barrels among orange autumn trees" loading="lazy" width="1920" height="1080"></a><figcaption>Campsite in the woods <a href="screenshot_8.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_9.jpg"><img src="screenshot_9.jpg" alt="A forest camp with a blue-roofed hut and a lookout deck beside a landing pad" loading="lazy" width="1920" height="1080"></a><figcaption>Forest outpost <a href="screenshot_9.jpg" download>JPG</a></figcaption></figure>
+      <figure><a href="screenshot_10.jpg"><img src="screenshot_10.jpg" alt="Overhead view of a landing pad, lakes and rocks, with the flight readout" loading="lazy" width="1920" height="1080"></a><figcaption>Overhead view <a href="screenshot_10.jpg" download>JPG</a></figcaption></figure>
+    </div>
+    <p class="note">All screenshots are 1920 × 1080, captured from the game. Tap an image to open it full size, or use the JPG link to save it.</p>
+  </div>
+</section>
+
+<section class="band" id="art">
+  <div class="wrap">
+    <h2 class="brand" data-brand>Logo and art</h2>
+    <div class="art">
+      <figure><div class="ph"><img src="logo.png" alt="Season 1 badge logo" loading="lazy"></div><figcaption><a href="logo.png" download>Badge logo</a>, transparent PNG, 1236 × 1006</figcaption></figure>
+      <figure><div class="ph"><img src="keyart.jpg" alt="Key art" loading="lazy"></div><figcaption><a href="keyart.jpg" download>Key art</a> (title screen), 1920 × 1080</figcaption></figure>
+      <figure><div class="ph"><img src="banner.jpg" alt="Banner with the badge over a village scene" loading="lazy"></div><figcaption><a href="banner.jpg" download>Banner</a>, 1920 × 1080</figcaption></figure>
+      <figure><div class="ph"><img src="ships_lineup.png" alt="Ship lineup" loading="lazy"></div><figcaption><a href="ships_lineup.png" download>Ship lineup</a>, 2400 × 620</figcaption></figure>
+      <figure><div class="ph"><img src="thumb.png" alt="Social card" loading="lazy"></div><figcaption><a href="thumb.png" download>Social card</a>, 1200 × 630</figcaption></figure>
+    </div>
+    <p class="note">Please keep the badge whole: don't crop the ring, recolour the world or stretch it. On dark or busy backgrounds the badge's purple centre keeps it readable.</p>
+  </div>
+</section>
+
+<section class="band" id="credits">
+  <div class="wrap">
+    <h2 class="brand" data-brand>Credits</h2>
+    <div class="card credits">
+      <ul>
+        <li><b>Spacecraft, characters, nature and beach models, and title artwork:</b> Doodles.</li>
+        <li><b>Forest, town and survival models, crosshairs and sound effects:</b> <a href="https://kenney.nl">Kenney</a> (CC0): Mini Forest, Fantasy Town Kit, Survival Kit, Crosshair Pack, Interface Sounds and Digital Audio.</li>
+        <li><b>Font:</b> Fredoka, from Google Fonts (SIL Open Font License).</li>
+        <li><b>Code:</b> <a href="https://github.com/yourfavwhitemex/doodles-space-mission">github.com/yourfavwhitemex/doodles-space-mission</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>Doodles Space Mission · Season 1 · <a href="../">Play in your browser</a></footer>
+
+<script>
+// pastel letters with a black outline, like the Doodles logo
+const PAL=['#ffb0dc','#aebff9','#98e9ec','#98efc4','#fde27a','#fdc68c'];
+document.querySelectorAll('[data-brand]').forEach(h=>{const t=h.textContent;let k=0;h.textContent='';h.setAttribute('aria-label',t);
+  t.split(' ').forEach((w,i)=>{if(i)h.appendChild(document.createTextNode(' '));const wd=document.createElement('span');wd.className='wd';wd.setAttribute('aria-hidden','true');
+    for(const ch of w){const s=document.createElement('span');s.className='lt';s.textContent=ch;s.style.color=PAL[k++%PAL.length];wd.appendChild(s)}h.appendChild(wd)})});
+document.querySelectorAll('[data-copy-btn]').forEach(b=>b.addEventListener('click',async()=>{
+  const t=b.parentElement.querySelector('[data-copy]').textContent.trim();
+  try{await navigator.clipboard.writeText(t);b.textContent='Copied!'}catch(e){const r=document.createRange();r.selectNodeContents(b.parentElement.querySelector('[data-copy]'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected: press copy'}
+  setTimeout(()=>b.textContent='Copy',1800)}));
+</script>
+</body>
+</html>

@@ -14,7 +14,7 @@ python3 -m http.server 8000
 
 then visit `http://localhost:8000`.
 
-Online it is published with GitHub Pages; see below.
+Online it is published with GitHub Pages; see below. The press kit is in `press/` (online at `/press`).
 
 ## Controls
 
